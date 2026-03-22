@@ -1,0 +1,33 @@
+# Shmix Carpentry & Renovations
+> Sydney-based carpentry and renovation specialists. Expert structural carpentry, steel beam installation, internal fit-outs, custom decks and pergolas.
+
+## Business
+- Name: Shmix Carpentry & Renovations
+- Owner: Mohamed Chmait
+- Phone: 0400 519 277
+- Email: Shmixnco@gmail.com
+- Location: Sydney, NSW, Australia
+- Website: https://shmixcarpentry.com.au
+
+## Services
+- Structural Carpentry: Load-bearing frames, wall removal, structural repairs
+- Steel Beams Installation: Open-plan conversions, structural steel, engineer coordination
+- Internal Carpentry: Custom joinery, built-ins, skirting, door frames, feature walls
+- Doors, Decks & Pergolas: Timber decks, pergola design, door installation
+
+## Pages
+- / — Homepage with all services overview, portfolio preview, FAQs
+- /services — Services overview page
+- /services/structural-carpentry — Structural carpentry service detail
+- /services/steel-beams-installation — Steel beam installation service detail
+- /services/internal-carpentry — Internal carpentry service detail
+- /services/doors-decks-pergolas — Decks, pergolas and doors service detail
+- /gallery — Project photo gallery
+- /about — About Shmix and Mohamed Chmait
+- /contact — Contact form and quote request
+
+## Key Facts
+- Fully licensed and insured NSW carpentry business
+- Services all of Sydney and greater metropolitan area
+- Free quotes, no obligation
+- Specialises in residential renovations and structural work
